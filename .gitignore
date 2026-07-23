@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# Data, outputs, and large model artifacts should stay outside Git history.
+data/
+datasets/
+logs/
+plots/
+checkpoints/
+weights/*.pth
+weights/*.pt
+weights/*.bin
+weights/*.safetensors
+*.ckpt
+
+# Local machine/editor state.
+.DS_Store
+.idea/
+.vscode/
+.env
+*.log

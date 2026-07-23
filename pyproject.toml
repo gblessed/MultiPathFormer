@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multipathformer"
+version = "0.1.0"
+description = "Release code for MultiPathFormer, a foundation model for multipath wireless propagation."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Blessed G."}
+]
+dependencies = [
+  "torch>=2.0",
+  "numpy>=1.23",
+  "pandas>=1.5",
+  "scikit-learn>=1.2",
+  "tqdm>=4.64",
+  "pyyaml>=6.0",
+  "deepmimo",
+  "huggingface_hub>=0.20",
+  "safetensors>=0.4",
+]
+
+[tool.setuptools.packages.find]
+include = ["multipathformer*"]

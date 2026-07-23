@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "MultiPathFormer: A Foundation Model for Multipath Wireless Propagation"
+message: "If you use this code or checkpoint, please cite the associated MultiPathFormer paper."
+type: software
+authors:
+  - family-names: "Blessed"
+    given-names: "G."
+repository-code: "https://github.com/blessedg/MultiPathFormer"
+date-released: "2026-07-23"
+license: MIT
