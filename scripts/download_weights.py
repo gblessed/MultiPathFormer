@@ -11,7 +11,7 @@ from huggingface_hub import hf_hub_download
 
 def parse_args():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--repo-id", default="blessedg/multipathformer-foundation-27scenarios")
+    parser.add_argument("--repo-id", default="gblessed/multipathformer-foundation-27scenarios")
     parser.add_argument("--filename", default="first_step_residual_corridor_concat_27scenarios_44710a4a_best_model_checkpoint.pth")
     parser.add_argument("--local-dir", type=Path, default=Path("weights"))
     return parser.parse_args()

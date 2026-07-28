@@ -32,7 +32,7 @@ After the Hugging Face model repo is created:
 
 ```bash
 python scripts/download_weights.py \
-  --repo-id blessedg/multipathformer-foundation-27scenarios \
+  --repo-id gblessed/multipathformer-foundation-27scenarios \
   --local-dir weights
 ```
 
