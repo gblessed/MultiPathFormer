@@ -22,7 +22,7 @@ from huggingface_hub import hf_hub_download
 from multipathformer.inference import MultiPathFormerPredictor, prediction_to_rows
 
 
-HF_REPO_ID = os.environ.get("HF_REPO_ID", "gblessed/multipathformer-foundation-27scenarios")
+HF_REPO_ID = os.environ.get("HF_REPO_ID", "gblessed/multipathformer")
 CHECKPOINT_FILENAME = "first_step_residual_corridor_concat_27scenarios_44710a4a_best_model_checkpoint.pth"
 AUGMENTED_PROMPT_JSON = Path(os.environ.get("AUGMENTED_PROMPT_JSON", "examples/augmented_prompt.json"))
 FIRST_STEP_BASELINE_JSON = Path(os.environ.get("FIRST_STEP_BASELINE_JSON", "examples/first_step_baseline.json"))

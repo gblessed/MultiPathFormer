@@ -4,7 +4,7 @@ The released foundation checkpoint is intentionally not committed to this Git re
 
 Recommended hosting:
 
-- Hugging Face Hub model repo: `gblessed/multipathformer-foundation-27scenarios`
+- Hugging Face Hub model repo: `gblessed/multipathformer`
 - Filename: `first_step_residual_corridor_concat_27scenarios_44710a4a_best_model_checkpoint.pth`
 - Local research checkpoint source:
   `/home/blessedg/Pathformer/checkpoints_first_step_residual_corridor_concat_200/first_step_residual_corridor_concat_27scenarios_44710a4a_best_model_checkpoint.pth`
@@ -18,7 +18,7 @@ Download after the model repo is created:
 
 ```bash
 python scripts/download_weights.py \
-  --repo-id gblessed/multipathformer-foundation-27scenarios \
+  --repo-id gblessed/multipathformer \
   --local-dir weights
 ```
 
