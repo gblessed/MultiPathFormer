@@ -6,6 +6,10 @@ This repository is the clean release companion for the paper:
 
 > MultiPathFormer: A Foundation Model for Multipath Wireless Propagation
 
+Model weights and the Hugging Face model card are available at:
+
+https://huggingface.co/gblessed/multipathformer
+
 ## What Is Included
 
 - A reusable `multipathformer` Python package.
@@ -14,7 +18,7 @@ This repository is the clean release companion for the paper:
 - `configs/foundation_27scenarios.yaml` with the foundation scenario list and architecture.
 - Weight download/conversion helpers.
 
-The large checkpoint is not stored in Git history. Use Hugging Face Hub or a GitHub Release asset for the released weights.
+The large checkpoint is not stored in Git history. Use the Hugging Face model repo for the released weights.
 
 ## Installation
 
@@ -114,8 +118,6 @@ The released checkpoint is trained on DeepMIMO ray-tracing scenarios. Real-world
 ```bibtex
 @inproceedings{multipathformer2026,
   title={MultiPathFormer: A Foundation Model for Multipath Wireless Propagation},
-  author={Blessed, G.},
-  booktitle={IEEE INFOCOM},
   year={2026}
 }
 ```
