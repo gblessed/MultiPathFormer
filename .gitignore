@@ -22,7 +22,7 @@ weights/*.pt
 weights/*.bin
 weights/*.safetensors
 *.ckpt
-
+docs/
 # Local machine/editor state.
 .DS_Store
 .idea/
